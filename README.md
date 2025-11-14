@@ -1,0 +1,2 @@
+# servidor
+qlq cs
